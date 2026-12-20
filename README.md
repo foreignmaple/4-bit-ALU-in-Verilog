@@ -54,13 +54,13 @@ Both testbenches loop through every input combination, compare `{cout, sum}` aga
 
 #### 1-Bit Full Adder Waveform
 
-![1-bit full adder waveform](waveforms/full_adder_1bit.png)
+![1-bit full adder waveform](adder/waveforms/full_adder_1bit.png)
 
 #### 4-Bit Ripple-Carry Adder Waveform
 
 Shows `a`, `b`, `cin`, `sum`, `cout`, and internal carries `dut.c1`, `dut.c2`, and `dut.c3`:
 
-![4-bit ripple-carry adder waveform](waveforms/ripple_carry_adder_4bit.png)
+![4-bit ripple-carry adder waveform](adder/waveforms/ripple_carry_adder_4bit.png)
 
 ### Carry Propagation
 
